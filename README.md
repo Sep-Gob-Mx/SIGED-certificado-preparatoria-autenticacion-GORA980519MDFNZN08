@@ -1,0 +1,2 @@
+# SIGED-certificado-preparatoria-autenticacion-GORA980519MDFNZN08
+GORA980519MDFNZN08
